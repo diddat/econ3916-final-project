@@ -1,0 +1,16 @@
+ML Prediction Project: Milestone 1
+Tristan Didda
+
+Prediction Question
+Can we predict the median gross rent of a U.S. place (city or town) using its housing and demographic characteristics, including rental vacancy rate, median household income, population, share of renter-occupied housing, and median year housing was built?
+
+Dataset and Source
+American Community Survey (ACS) 2025 5-Year Estimates, place-level data, published by the U.S. Census Bureau. Data will be pulled from data.census.gov / the Census API. Each observation is a U.S. place; the target variable is median gross rent (table B25064), and predictors come from tables on vacancy (B25004), income (B19013), tenure (B25003), housing age (B25035), and population (B01003).
+
+Stakeholder
+City housing and planning departments. Reliable rent predictions help them identify places where rents are likely higher than local fundamentals suggest, set affordability targets, and decide where to direct housing subsidies or new development incentives.
+
+Planned Models
+1. Linear Regression (with Ridge regularization): an interpretable baseline that shows how each characteristic relates to rent.
+2. Random Forest Regressor: a nonlinear model that can capture interactions and threshold effects (e.g., rent rising sharply above certain income levels).
+Models will be trained on 80% of the data and evaluated on a held-out 20% test set using RMSE, MAE, and R².
